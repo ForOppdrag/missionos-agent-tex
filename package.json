@@ -1,0 +1,18 @@
+{
+  "name": "@missionos/agent-tex",
+  "version": "1.0.0",
+  "description": "Tex W. — Talent Intelligence Lead. Scores and qualifies expert profiles against mission requirements.",
+  "author": "Oppdrag <team@oppdrag.tech>",
+  "license": "UNLICENSED",
+  "private": false,
+  "keywords": ["ai-agent", "missionos", "oppdrag", "talent-intelligence", "llm"],
+  "homepage": "https://oppdrag.tech/missionos",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/ForOppdrag/missionos-agent-tex"
+  },
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "scripts": { "build": "tsc" },
+  "peerDependencies": { "typescript": ">=5.0" }
+}
