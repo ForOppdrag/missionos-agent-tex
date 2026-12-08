@@ -93,6 +93,14 @@ POST /api/agents/tex
 
 ---
 
+## Repository scope
+
+This public repository documents an agent interface in the MissionOS ecosystem. The proprietary implementation and platform runtime are not distributed here. API examples describe the platform contract, not a standalone hosted service or a verified performance benchmark.
+
+Scores are indicative, not validated measures of human ability. Do not use them as the sole basis for recruitment or other decisions affecting individuals. Review evidence, uncertainty, data protection and fairness with a qualified human decision-maker.
+
+Related documentation: [Oppdrag.tech GitHub profile](https://github.com/ForOppdrag) · [Company website](https://oppdrag.tech/).
+
 ## License
 
 `UNLICENSED` — Implementation is proprietary to [Oppdrag](https://oppdrag.tech).  
